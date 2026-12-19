@@ -1,3 +1,4 @@
+هذا هو كود ملف international-law-exam-v3.html كاملًا لنسخه ولصقه مباشرة في GitHub:
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -7,9 +8,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="الاختبار">
-<link rel="apple-touch-icon" href="IMG_6192.png">
-<title>اختبار أحكام الالتزام</title>
-<meta name="claude:search" content="محاكاة لواجهة اختبار إلكتروني نهائي في مادة أحكام الالتزام باثنين وثلاثين سؤالًا: اختيار من متعدد، وصح وخطأ، وأسئلة مقالية. فيه عداد تنازلي لساعتين، وقائمة أرقام الأسئلة على الجانب، وتصحيح تلقائي مع إجابات نموذجية. واجهة داكنة شبيهة بمنصات الاختبارات الجامعية.">
+<link rel="apple-touch-icon" href="icon.png">
+<title>اختبار القانون الدولي العام 1</title>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#1f1f1f;--hd:#41403b;--top:#1c1c1b;--col:#1a1a19;--op:#2a2a28;--ln:#55544f;--ink:#f4f4f2;--mut:#a7a6a0;--g:#cdf23f;--gb:#63c52c;--b:#3479f2;--o:#f2a53e;--un:#56627a;--trk:#1c2230}
@@ -59,7 +59,7 @@ button:focus-visible,textarea:focus-visible{outline:2px solid var(--b);outline-o
 <span class="lb">اسم الطالب</span>
 <span class="nm" id="nm"></span>
 <span class="r">الرقم الجامعي &nbsp;<bdi dir="ltr" id="sid"></bdi></span>
-<span class="r">الأسئلة &nbsp;<bdi dir="ltr" id="cnt">32/0</bdi></span>
+<span class="r">الأسئلة &nbsp;<bdi dir="ltr" id="cnt">30/0</bdi></span>
 <span class="r">الوقت &nbsp;<bdi dir="ltr" id="mins">120/0</bdi> (دقيقة)</span>
 <div class="sec"><span><span>Default Section</span><span id="secp">0%</span></span><u><b id="secb" style="width:0"></b></u></div>
 </div>
@@ -163,29 +163,39 @@ textarea{width:100%;min-height:260px;background:var(--op);border:1px solid var(-
 .st h2{margin:0 0 6px;font-size:20px}.st p{color:var(--mut);margin:0 0 16px;font-size:13px}
 .st label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px}
 .st input{width:100%;min-height:44px;border-radius:6px;border:1px solid var(--ln);background:var(--op);color:var(--ink);font:inherit;font-size:16px;padding:0 12px}
-.cd{text-align:center}
-.cd .lk{width:56px;height:56px;border-radius:50%;background:#2c3a55;display:grid;place-items:center;margin:0 auto 12px}
-.cd .lk svg{width:24px;fill:none;stroke:#8fb4ff;stroke-width:2}
-.cd input{text-align:center;font-size:26px!important;letter-spacing:14px;min-height:56px!important;font-weight:700}
-.st .bk{background:transparent;border:1.5px solid var(--ln);color:var(--ink);margin-top:10px}
-.ce{color:#ef5a5a;font-size:13px;min-height:18px;margin-top:6px}
 .st button{width:100%;min-height:46px;margin-top:18px;border-radius:7px;background:var(--b);color:#fff;font-weight:700}
-.sw2{display:flex;flex-direction:column;min-height:100vh}
-.sw2 .in{flex:1;padding:90px 20px 20px;max-width:1180px;width:100%;margin:auto}
-.ck{width:40px;height:40px;border-radius:50%;background:#1d6b3e;display:grid;place-items:center;margin-inline-start:auto}
-.ck svg{width:18px;stroke:#4fd389;fill:none;stroke-width:3}
-.sw2 h2{font-size:clamp(22px,4vw,34px);color:#777;margin:14px 0 22px}
-.up2{background:#151515;border-radius:8px;padding:14px 16px}
-.up2 .a{color:#8a8a8a;font-size:15px}
-.up2 .b{display:flex;align-items:center;gap:16px;margin-top:10px;color:#7d7d7d;font-size:13px;direction:ltr}
-.up2 .b i{flex:1;height:3px;background:#1e3a26;border-radius:2px;overflow:hidden}
-.up2 .b i b{display:block;height:100%;width:0;background:#2e8b4d;transition:width 1.2s ease}
-.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
-.kp div{background:#151515;border-radius:8px;padding:12px 14px}
-.kp span{display:block;color:#7d7d7d;font-size:12px}
-.kp b{display:block;color:#bdbdbd;font-size:20px;font-weight:700;margin-top:2px}
-.ft{background:#131313;padding:18px 20px}
-.ft button{width:100%;max-width:1140px;display:block;margin:auto;min-height:42px;border-radius:8px;background:#13213b;color:#8e9bb3;font-weight:500}
+.exl{min-height:100vh;background:#121213;color:#f1f1f3;display:flex;flex-direction:column;direction:rtl}
+.ex-top{background:#1e1f22;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #2d2f34}
+.ex-w{display:flex;align-items:center;gap:10px}
+.ex-w .wt{font-size:12px;color:#9ea2ab;display:block;line-height:1.2}
+.ex-w .wn{font-size:14px;font-weight:800;color:#fff;display:block;margin-top:2px}
+.ex-av{width:34px;height:34px;border-radius:50%;background:#6b6f76;display:grid;place-items:center;flex:none}
+.ex-av svg{width:20px;height:20px;fill:#1e1f22}
+.ex-ic{display:flex;align-items:center;gap:14px;color:#d6d8de}
+.ex-ic button{width:26px;height:26px;display:grid;place-items:center;border-radius:50%}
+.ex-ic svg{width:18px;height:18px;stroke:#d6d8de;fill:none;stroke-width:2}
+.ex-tabs{display:grid;grid-template-columns:1fr 1fr;background:#16171a;border-bottom:1px solid #26282d}
+.ex-tabs button{padding:13px 10px;font-weight:700;font-size:14px;color:#9a9ea6;border-bottom:3px solid transparent}
+.ex-tabs button.on{color:#fff;border-bottom-color:#2b7de9}
+.ex-subbar{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 8px;gap:12px}
+.ex-all{display:flex;align-items:center;gap:10px;font-size:13px;color:#cfd2d9;font-weight:700}
+.ex-tog{width:46px;height:26px;border-radius:13px;background:#5b5d62;position:relative;flex:none}
+.ex-tog::after{content:"";position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.ex-cnt{font-size:13px;color:#cfd2d9;font-weight:700}
+.ex-card{margin:8px 14px 18px;background:#242528;border-radius:12px;border-right:4px solid #3479f2;overflow:hidden;box-shadow:0 6px 20px #0006}
+.ex-hd{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px;border-bottom:1px solid #34363b;align-items:start}
+.ex-dt{color:#c5c8cf;font-size:12px;font-weight:700;line-height:1.45;direction:ltr;text-align:left}
+.ex-ti{font-size:15px;font-weight:800;color:#fff;line-height:1.5}
+.ex-rows{padding:10px 14px 14px;display:flex;flex-direction:column;gap:10px}
+.ex-row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.ex-row .k{color:#9ea2ab;font-weight:700}
+.ex-row .v{color:#f4f4f6;font-weight:800}
+.ex-row .v.ltr{direction:ltr;font-variant-numeric:tabular-nums}
+.ex-row .v.st{color:#3d8bfd}
+.ex-row .v.up{color:#e6e8ee}
+.ex-act{padding:0 14px 16px;display:flex;flex-direction:column;gap:10px}
+.ex-btn{width:100%;min-height:44px;border-radius:10px;border:1.5px solid #3c5d8a;background:#1b222c;color:#4ea1ff;font-weight:800;font-size:15px}
+.ex-btn.sec{border-color:#444852;background:#2c2e33;color:#d6d8de}
 .nt{position:fixed;inset:0;display:none;place-items:center;background:#0006;z-index:9;padding:16px}
 .nt.on{display:grid}
 .nb{position:relative;width:min(340px,100%);background:#2c2c2c;border:1px solid #5a5a5a;border-radius:4px;padding:36px 12px 12px;text-align:center}
@@ -195,8 +205,40 @@ textarea{width:100%;min-height:260px;background:var(--op);border:1px solid var(-
 .nb p{margin:0 0 14px;font-size:14px}
 .nb button{width:100%;min-height:36px;border-radius:3px;background:#22b573;color:#fff;font-size:14px}
 </style>
-<div class="ov" id="start"><form class="st" id="sf"><h2>اختبار – أحكام الالتزام</h2><p>محاكاة للتدريب وليست اختبارًا رسميًا. ٣٢ سؤالًا · ساعتان.</p><label for="sn">اسم الطالب</label><input id="sn" required autocomplete="off"><label for="ss">الرقم الجامعي</label><input id="ss" inputmode="numeric" autocomplete="off"><button>بدء الاختبار</button></form></div>
-<div class="ov" id="sub"><div class="sw2"><div class="in"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div><h2>تم تحميل بيانات الاختبار بنجاح!</h2><div class="up2"><div class="a">تم رفع البيانات</div><div class="b"><span id="sp">…</span><i><b id="sbar"></b></i></div></div></div><div class="ft"><button id="show">قائمة الاختبارات</button></div></div></div>
+<div class="ov" id="start"><form class="st" id="sf"><h2>اختبار – القانون الدولي العام 1</h2><p>٣٠ سؤالًا (٢٨ موضوعي + ٢ مقالي) · ساعتان.</p><label for="sn">اسم الطالب</label><input id="sn" required autocomplete="off"><label for="ss">الرقم الجامعي</label><input id="ss" inputmode="numeric" autocomplete="off"><button>بدء الاختبار</button></form></div>
+<div class="ov" id="sub"><div class="exl">
+<div class="ex-top">
+  <div class="ex-w">
+    <span class="ex-av" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"/></svg></span>
+    <div><span class="wt">Welcome</span><span class="wn" id="exName"></span></div>
+  </div>
+  <div class="ex-ic">
+    <button type="button" id="exReload" aria-label="تحديث"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8m0-5v5h-5"/></svg></button>
+    <button type="button" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    <button type="button" aria-label="إعدادات"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <button type="button" aria-label="معلومات"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 7h.01"/></svg></button>
+  </div>
+</div>
+<div class="ex-tabs"><button type="button" class="on" id="tabEval">الاختبارات التقييمية</button><button type="button" id="tabDemo">الاختبارات التجريبية</button></div>
+<div class="ex-subbar"><div class="ex-all"><span class="ex-tog" aria-hidden="true"></span><span>فتح جميع الاختبارات</span></div><div class="ex-cnt">إجمالي الاختبارات 1</div></div>
+<div class="ex-card" id="exCard">
+  <div class="ex-hd">
+    <div class="ex-dt" id="exDate">19 Dec 2026<br>10:30 AM</div>
+    <div class="ex-ti">الاختبار النهائي الموحد لمقرر القانون الدولي العام 1 (135 حقق)- الفصل الدراسي الأول 1448هـ</div>
+  </div>
+  <div class="ex-rows">
+    <div class="ex-row"><span class="k">Course</span><span class="v">القانون الدولي العام (1)</span></div>
+    <div class="ex-row"><span class="k">Duration</span><span class="v ltr">02:00:00</span></div>
+    <div class="ex-row"><span class="k">Proctored</span><span class="v">Yes</span></div>
+    <div class="ex-row"><span class="k">Status</span><span class="v st">Exam Ended</span></div>
+    <div class="ex-row"><span class="k">Upload Status</span><span class="v up">Uploaded</span></div>
+  </div>
+  <div class="ex-act">
+    <button type="button" class="ex-btn" id="show">عرض النتيجة</button>
+    <button type="button" class="ex-btn sec" id="exBackExam">العودة لصفحة الاختبار</button>
+  </div>
+</div>
+</div></div>
 <div class="nt" id="nt"><div class="nb"><span class="c"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><h4>إشعار</h4><p>تم تحميل بيانات الاختبار بنجاح!</p><button id="ok">موافق</button></div></div>
 <style>
 @media(max-width:700px){
@@ -229,44 +271,45 @@ textarea{width:100%;min-height:260px;background:var(--op);border:1px solid var(-
 <script>
 {
 const MCQ=[
-["الالتزام ديانة (الالتزام الطبيعي) ينطوي على:",["عنصر المديونية دون المسؤولية","عنصر المسؤولية دون المديونية","عنصري المديونية والمسؤولية معًا","لا مديونية فيه ولا مسؤولية"],0],
-["الحد الأعلى للغرامة التهديدية التي يفرضها قاضي التنفيذ:",["خمسة آلاف ريال يوميًا","عشرة آلاف ريال يوميًا","عشرون ألف ريال يوميًا","لا حد أعلى لها"],1],
-["الشرط الجزائي عن التأخر في سداد دين محله مال في الذمة:",["جائز مطلقًا","جائز إذا كان في حدود المعقول عرفًا","غير جائز لأنه ربا صريح","جائز بإذن المحكمة فقط"],2],
-["لا تُسمع دعوى عدم نفاذ التصرف (البوليصية) بانقضاء:",["سنة من علم الدائن بسبب عدم النفاذ، وفي جميع الأحوال عشر سنوات من التصرف","ستة أشهر من تاريخ التصرف","ثلاث سنوات من علم الدائن","خمس سنوات من تاريخ التصرف"],0],
-["لا تنفذ حوالة الدين المنعقدة بين المحيل والمحال عليه في حق الدائن إلا:",["بإعلانه بها","بإقراره لها","بعلمه بها بأي وسيلة","بموافقة المحكمة"],1],
-["الأجل الذي يترتب على حلوله انقضاء الالتزام هو:",["الأجل الواقف","الأجل القضائي","نظرة الميسرة","الأجل الفاسخ"],3],
-["في الالتزام التخييري، يكون الخيار عند عدم الاتفاق أو النص:",["للدائن","للمحكمة","للمدين","للغير"],2],
-["هلاك الأصل بسبب أجنبي في الالتزام البديل يؤدي إلى:",["انتقال الالتزام إلى البدل","تخيير الدائن بين البدل والتعويض","تحول الالتزام إلى تعويض","انقضاء الالتزام"],3],
-["إذا عُلّق الالتزام على شرط واقف يتوقف على محض إرادة المدين:",["يصح الالتزام وينفذ فورًا","لا يكون الالتزام قائمًا","يتحول الشرط إلى أجل","يصح الالتزام ويبطل الشرط"],1],
-["عند تعدد الديون وعدم تعيين المدين للدين الذي يريد وفاءه، يُحسب المدفوع:",["من الدين الأقدم نشأة","من الدين الأكبر مقدارًا","من الدين الحال، فإن تعددت فمن أشدها كلفة على المدين","بنسبة كل دين"],2],
-["إذا كان الدائن وارثًا للمدين:",["لا تتحد الذمة، ويكون كسائر الدائنين في اقتضاء دينه من التركة","تتحد الذمة وينقضي الدين","ينقضي الدين بقدر نصيبه فقط","يسقط الدين بالإرث"],0],
-["مدة عدم سماع الدعوى في حقوق أصحاب المهن الحرة كالأطباء والمحامين:",["سنة واحدة","عشر سنوات","ثلاث سنوات","خمس سنوات"],3],
-["يترتب أثر المقاصة النظامية:",["من وقت التمسك بها","من الوقت الذي يصبح فيه الدينان صالحين للمقاصة (بأثر رجعي)","من وقت صدور الحكم","من وقت نشوء أقدم الدينين"],1],
-["الصورية التي تتناول نوع العقد لا وجوده (كبيع يخفي هبة) هي:",["الصورية النسبية","الصورية المطلقة","الدعوى غير المباشرة","حبس المال"],0],
-["الإبراء:",["يتوقف على قبول المدين","يشترط فيه شكل خاص","لا يتوقف على قبول المدين، لكن إذا ردّه عاد الدين","لا يصح إلا من دين حال"],2]];
+["الفرع الذي يُعد أقدم وأهم فروع القانون الدولي العام هو:",["القانون الدولي للبيئة","قانون المنظمات الدولية","القانون الدولي الاقتصادي","القانون الدولي للبحار"],1],
+["تُقسّم الاتفاقيات الدولية في القانون الدولي الإنساني إلى طائفتين رئيسيتين هما قانون لاهاي وقانون جنيف، حيث يختص قانون لاهاي بـ:",["حماية ضحايا المنازعات المسلحة","تنظيم سير العمليات القتالية وأساليب القتال","حماية حقوق الإنسان وقت السلم","تنظيم الملاحة في البحار"],1],
+["الفرق الأساسي بين القانون الدولي الجنائي والقانون الجنائي الدولي أن الأخير يُعد:",["فرعًا من القانون الدولي العام يعاقب على الجرائم الدولية","فرعًا من القانون الجنائي الداخلي يهتم بالجرائم الوطنية ذات العنصر الأجنبي","قانونًا خاصًا بالمنظمات الدولية","مجموعة قواعد عرفية لحماية البيئة"],1],
+["المعاهدات التي تتعارض مع قاعدة آمرة قائمة من قواعد القانون الدولي العام (النظام العام الدولي) تكون وفق اتفاقية فيينا ١٩٦٩:",["صحيحة مع المسؤولية الدولية","قابلة للإبطال النسبي فقط","باطلة بطلانًا مطلقًا","سارية لحين موافقة مجلس الأمن"],2],
+["وفقًا لمذهب الثنائية في العلاقة بين القانون الدولي والقانون الوطني، في حال وجود تعارض بينهما:",["يطبق القانون الدولي تلقائيًا","يطبق القانون الوطني حتى وإن رتب ذلك المسؤولية الدولية","يتعادل القانونان ولا يطبق أيهما","تلغى القاعدة الوطنية تلقائيًا"],1],
+["في المملكة العربية السعودية، يتم إصدار المعاهدات والاتفاقيات الدولية والمصادقة عليها بـ:",["قرار من وزارة الخارجية","مرسوم ملكي بعد دراستها في مجلس الشورى ومجلس الوزراء","توقيع رئيس مجلس الشورى فقط","تصويت شعبي مباشر"],1],
+["أي من المصادر التالية لم تُذكر صراحة في المادة ٣٨ من النظام الأساسي لمحكمة العدل الدولية؟",["الاتفاقيات الدولية","الأعراف الدولية","قرارات المنظمات الدولية والتصرفات بالإرادة المنفردة","المبادئ العامة للقانون"],2],
+["المعاهدات التي تُبرمها الدول ولا تحتاج إلى إجراء التصديق وتدخل حيز النفاذ بمجرد التوقيع عليها تُسمى:",["المعاهدات الشارعة","الاتفاقات المبرمة في الشكل المبسط","المعاهدات التأسيسية","المعاهدات الشفوية"],1],
+["أي من الاتحادات الدولية التالية يُلغي الشخصية القانونية الدولية للدول الأعضاء فيه فيجعل حقها في إبرام المعاهدات ناقصًا؟",["الاتحاد الشخصي","الاتحاد الكونفدرالي","الاتحاد الفيدرالي والحقيقي","لا شيء مما سبق"],2],
+["يُعد من المستثنين من تقديم أوراق التفويض عند إجراء المفاوضات وفق اتفاقية فيينا ١٩٦٩:",["أعضاء البرلمان","وزراء الخارجية","رؤساء الشركات متعددة الجنسيات","المستشارون القانونيون"],1],
+["وفقًا للمادة ١٨ من عهد عصبة الأمم والمادة ١٠٢ من ميثاق الأمم المتحدة، يترتب على عدم تسجيل المعاهدة في الأمم المتحدة:",["بطلان المعاهدة وانعدام أثرها بين أطرافها","صحة المعاهدة ونفاذها بين أطرافها مع عدم جواز التمسك بها أمام أجهزة الأمم المتحدة","تحولها إلى عرف دولي","تعليقها لمدة ١٢ شهرًا فقط"],1],
+["إذا علمت الدولة بإفساد ممثلها عند إبرام معاهدة واستمرت في تنفيذها، فلا يحق لها بعد ذلك طلب إبطال المعاهدة تطبيقًا لـ:",["مبدأ نسبية آثار المعاهدات","نظرية الإغلاق","مبدأ عدم الرجعية","شرط الدولة الأولى بالرعاية"],1],
+["تكون المعاهدة الدولية باطلة بطلانًا نسبيًا في حالة:",["الإكراه الموجه ضد الدولة ذاتها","تعارضها مع قاعدة آمرة","إبرامها تحت تأثير الغلط أو الغش أو إفساد الممثل","ظهور قاعدة آمرة جديدة"],2],
+["الشرط الذي يتطلب موافقة الغير (صراحة وكتابة) لنفاذ حكم المعاهدة في مواجهته وفق اتفاقية فيينا يتعلق بـ:",["معاهدات تمنح الغير حقوقًا","معاهدات تفرض التزامات على عاتق الغير","معاهدات رسم الحدود","معاهدات المواصلات الدولية"],1]
+];
 const TF=[
-["لا تجوز كفالة الالتزام ديانة ولا رهنه.",0],
-["في الالتزام بالامتناع عن عمل، يجوز للدائن إزالة المخالفة بنفسه في حالة الاستعجال دون إذن المحكمة.",1],
-["الغرامة التهديدية وسيلة ضغط يُحكم بها بغض النظر عن الضرر.",0],
-["يملك القاضي تخفيض العربون أو زيادته.",1],
-["يُشترط في الدعوى غير المباشرة أن يكون حق الدائن مستحق الأداء.",1],
-["إذا تحقق الشرط الفاسخ زال الالتزام بأثر رجعي.",0],
-["إذا حل الأجل الفاسخ زال الالتزام دون أثر رجعي.",0],
-["يحل الدين المؤجل بموت الدائن.",1],
-["هلاك أحد المحال في الالتزام التخييري بسبب أجنبي يؤدي إلى انقضاء الالتزام.",1],
-["التضامن بين المدينين لا يُفترض، بل يكون باتفاق أو بنص نظامي.",0],
-["لا يُشترط رضا المدين لانعقاد حوالة الحق.",0],
-["يُجبر الدائن على قبول شيء غير المستحق إذا كان أعلى قيمة.",1],
-["لا يقضي القاضي بالمقاصة النظامية من تلقاء نفسه.",0],
-["الحق في حبس الشيء لا يعطي الحابس أولوية في استيفاء حقه منه.",0],
-["يجوز الاتفاق على تقصير مدة عدم سماع الدعوى.",1]];
+["يهتم القانون الدولي لحقوق الإنسان بحماية حقوق الإنسان وحرياته الأساسية وقت النزاعات المسلحة فقط.",1],
+["تُعد منظمة التجارة العالمية أهم منظمة دولية اقتصادية ولها جهاز خاص بتسوية النزاعات.",0],
+["يرى أنصار القوة الإلزامية للقانون الدولي أن الجزاء ليس ركنًا في القاعدة القانونية وإن كان ضروريًا لفعاليتها.",0],
+["المعاهدة الدولية الشفوية (غير المكتوبة) تعد معاهدة باطلة ولا تنتج أي أثر قانوني.",1],
+["يقتصر حق الفاتيكان في إبرام المعاهدات الدولية على الأغراض الدينية التي أُنشئ لأجلها.",0],
+["يلتزم أطراف المفاوضات قانونًا باستكمال إجراءات إبرام المعاهدة والتصديق عليها بمجرد نجاح المفاوضات.",1],
+["يجوز للدولة التحفظ على المعاهدة الثنائية كما هو الحال في المعاهدات الجماعية.",1],
+["يُعد سكوت الدولة وعدم اعتراضها على التحفظ خلال ١٢ شهرًا من إخطارها به قبولًا ضمنيًا به.",0],
+["وفق اتفاقية فيينا، لا يسري حكم بطلان المعاهدة بالإكراه الموجه ضد ممثل الدولة تطبيقًا لنظرية الإغلاق.",1],
+["القاعدة العامة أن المعاهدة الدولية ليس لها أثر رجعي ما لم يتفق أطرافها على خلاف ذلك.",0],
+["يجوز للدولة التمسك بالتغير الجوهري في الظروف لإنهاء معاهدات تحديد الحدود الدولية.",1],
+["يتميز إيقاف العمل بالمعاهدة عن إنهائها بأن الإيقاف يُحلل الأطراف من تنفيذها مؤقتًا مع بقاء المعاهدة قائمة كوثيقة قانونية.",0],
+["تختلف العادة الدولية عن العرف الدولي في أن العادة تفتقر إلى الركن المعنوي (الشعور بالإلزام).",0],
+["يُعد الاتحاد الأوروبي المثال الأبرز والوحيد حاليًا على منظمات التكامل التي تصدر قراراتها بالأغلبية.",0]
+];
 const ES=[
-["عدّد خصائص (مقومات) الشرط بوصفه من أوصاف الالتزام، مع التمثيل.","1) أمر مستقبل: فإن عُلّق على أمر وقع فعلًا كان الالتزام منجزًا ولو جهل المتعاقدان وقوعه.<br>2) غير محقق الوقوع: فالمحقق أجل لا شرط (الموت أجل، وينقلب شرطًا إذا اشتُرط وقوعه في فترة محددة).<br>3) غير مستحيل: فإن عُلّق على مستحيل استحالة مادية (إحياء ميت) أو قانونية (كسب طعن بعد فوات ميعاده) بطل الشرط والالتزام.<br>4) مشروع غير مخالف للنظام العام والآداب: لا ينشأ الالتزام إذا كان المقصود الحض على أمر غير مشروع.<br>5) ألا يتوقف على محض إرادة الملتزم إذا كان واقفًا («أدفع إن أردت»)، أما المتوقف على محض إرادة الدائن فصحيح، والفاسخ المتوقف على إرادة المدين صحيح.<br>6) عنصر عارض يضاف إلى الالتزام بعد تكوينه لا عنصر في تكوينه (الالتزام بالدفع لجراح إن أجرى العملية منجز)."],
-["قضية: اقترض محمد من فهد 9,000 ريال مستحقة الأداء، ثم اشترى فهد من محمد ساعة بـ 10,000 ريال حالّة. طالب محمد فهدًا بثمن الساعة كاملًا، فدفع فهد بالمقاصة. كيّف المسألة وبيّن الحكم مع ذكر الشروط والأثر.","التكييف: مقاصة نظامية، وهي من أسباب انقضاء الالتزام بما يعادل الوفاء: انقضاء دينين متقابلين بين شخصين بقدر الأقل منهما.<br>الشروط متوافرة: 1) دينان متقابلان (كلٌّ دائن ومدين للآخر، ولا يضر اختلاف السبب: قرض وثمن). 2) التماثل في المحل (نقود). 3) صلاحيتهما للمطالبة قضاءً (ليسا التزامًا طبيعيًا). 4) خلوهما من النزاع. 5) استحقاقهما للأداء (كلاهما حال). 6) قابليتهما للحجز.<br>الحكم: ينقضي الدينان بقدر الأقل (9,000)، فينقضي دين محمد كاملًا، ويبقى لمحمد على فهد 1,000 ريال فقط يطالبه بها.<br>المقاصة لا يقضي بها القاضي من تلقاء نفسه، وقد تمسك بها فهد فتقع. وأثرها رجعي من وقت صلاحية الدينين للمقاصة لا من وقت التمسك بها."]];
+["بيّن أركان المنظمة الدولية الثلاثة بإيجاز، مع توضيح الفرق بين المنظمة الدولية الحكومية والمنظمة الدولية غير الحكومية.","الأركان الثلاثة للمنظمة الدولية:<br>1) ركن الدولية: أن تنشأ من خلال اتحاد إرادات مجموعة من أشخاص القانون الدولي (الدول والمنظمات) بمقتضى معاهدة دولية.<br>2) ركن الدوام والاستمرار: أن تُنشأ لتحقيق مصالح وأهداف دائمة ومستمرة، وتمارس وظائفها بصفة مستمرة عبر أجهزة دائمة (على خلاف المؤتمرات والمحاكم المؤقتة).<br>3) ركن الإرادة الذاتية المستقلة: تمتع المنظمة بشخصية قانونية مستقلة وإرادة ذاتية متميزة عن إرادات أعضائها.<br><br>الفرق بين الحكومية وغير الحكومية:<br>- المنظمة الدولية الحكومية: تنشأ بموجب اتفاقيات دولية بين الدول وتخضع لقواعد القانون الدولي العام.<br>- المنظمة الدولية غير الحكومية: تنشأ بموجب اتفاقيات بين أشخاص خاصة من أكثر من دولة ولا تتمتع بالصفة الحكومية، وتخضع لقانون الدولة التي يوجد بها مقرها."],
+["وضح مفهوم التحفظ على المعاهدات الدولية وفق اتفاقيتي فيينا، واذكر الحالات الثلاث التي لا يجوز فيها إبداء التحفظ، مع بيان أثر الاعتراض على التحفظ.","مفهوم التحفظ: إعلان من جانب واحد، أيًا كانت صيغته أو تسميته، تصدره دولة أو منظمة دولية عند التوقيع أو التصديق أو التأكيد الرسمي أو القبول أو الموافقة أو الانضمام إلى معاهدة، بهدف استبعاد أو تعديل الأثر القانوني لبعض أحكامها في مواجهتها.<br><br>الحالات الثلاث لعدم جواز التحفظ:<br>1) إذا نصت المعاهدة صراحة على حظر التحفظ (مثل اتفاقية قانون البحار لعام ١٩٨٢).<br>2) إذا أجازت المعاهدة بعض التحفظات المحددة دون غيرها.<br>3) إذا كان التحفظ غير متوافق مع موضوع المعاهدة وهدفها.<br><br>أثر الاعتراض على التحفظ:<br>لا يمنع الاعتراض بذاته دخول المعاهدة حيز النفاذ بين الدولة المتحفظة والدولة المعترضة، إلا إذا أعلنت الدولة المعترضة صراحة عدم رغبتها في قيام العلاقة الاتفاقية بينهما."]
+];
 
 const Q=[...MCQ.map(x=>({t:'m',q:x[0],o:x[1],a:x[2]})),...TF.map(x=>({t:'t',q:x[0],o:['صح','خطأ'],a:x[1]})),...ES.map(x=>({t:'e',q:x[0],m:x[1]}))];
 const TY={m:['اختيارات متعددة','اختر الإجابة الصحيحة:'],t:['صح / خطأ','أجب بـ "صحيح" أو "خطأ":'],e:['مقالي','أجب عن السؤال التالي:']};
-const N=Q.length,DUR=120*60*1000,KEY='iltizam-exam-v1';
+const N=Q.length,DUR=120*60*1000,KEY='intl-law-exam-v1';
 let st={ans:{},flag:{},cur:0,start:0,done:false,fs:15,light:false,name:'',sid:'',seen:false};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.ans)st=s}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
@@ -319,10 +362,20 @@ $('sum').onclick=()=>{const f=Object.keys(st.flag).filter(k=>st.flag[k]).length;
 $('tools').onclick=()=>modal(`<h3>الأدوات</h3><p>تحكم بحجم الخط والوضع الليلي.</p><div class="bt" style="margin-bottom:10px"><button id="tp">تكبير الخط +</button><button id="tm2">تصغير الخط −</button></div><div class="bt" style="margin-bottom:10px"><button id="tsw">تبديل الوضع الليلي</button></div><div class="bt"><button data-x>إغلاق</button></div>`);
 function ask(){const l=N-done();modal(`<h3>تسليم الاختبار</h3><p>${l?`يوجد ${l} سؤال بدون إجابة. هل تريد تسليم الاختبار؟`:'تمت الإجابة على جميع الأسئلة. هل تريد تسليم الاختبار؟'}</p><div class="bt"><button data-x>رجوع</button><button id="yes" class="y">تسليم</button></div>`)}
 
+function renderExamList(){
+ const disp=(st.name||'طالب').trim();
+ $('exName').textContent='Welcome '+disp;
+ const d=new Date(st.start||Date.now());
+ const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ const pad2=n=>String(n).padStart(2,'0');
+ let h=d.getHours();const ap=h>=12?'PM':'AM';h=h%12||12;
+ $('exDate').innerHTML=`${pad2(d.getDate())} ${months[d.getMonth()]} ${d.getFullYear()}<br>${pad2(h)}:${pad2(d.getMinutes())} ${ap}`;
+}
 function finish(){
  st.done=true;save();clearInterval(tm);
  $('hdw').style.display='none';document.querySelector('.bd').style.display='none';
- if(!st.seen){$('sub').classList.add('on');$('sbar').style.width='0';setTimeout(()=>$('sbar').style.width='100%',50);setTimeout(()=>{$('sp').textContent='100%';$('nt').classList.add('on')},1300)}
+ renderExamList();
+ if(!st.seen){$('sub').classList.add('on');$('nt').classList.add('on')}
  let sc=0,h='';
  Q.forEach((x,i)=>{
   if(x.t!=='e'){const c=st.ans[i]===x.a;if(c)sc++;
@@ -345,6 +398,10 @@ function tick(){
 let tm;
 $('ok').onclick=()=>$('nt').classList.remove('on');
 $('show').onclick=()=>{st.seen=true;save();$('sub').classList.remove('on');$('res').classList.add('on');window.scrollTo(0,0)};
+$('exReload').onclick=()=>renderExamList();
+$('exBackExam').onclick=()=>{$('sub').classList.remove('on');$('hdw').style.display='';document.querySelector('.bd').style.display='';render()};
+$('tabEval').onclick=()=>{$('tabEval').classList.add('on');$('tabDemo').classList.remove('on');$('exCard').style.display=''};
+$('tabDemo').onclick=()=>{$('tabDemo').classList.add('on');$('tabEval').classList.remove('on');$('exCard').innerHTML='<div style="padding:24px;text-align:center;color:#9ea2ab;font-weight:700">لا توجد اختبارات تجريبية</div>'};
 $('sn').value=st.name;$('ss').value=st.sid;
 $('sf').addEventListener('submit',e=>{e.preventDefault();try{const d=document.documentElement,r=d.requestFullscreen||d.webkitRequestFullscreen;if(r){const p=r.call(d);if(p&&p.catch)p.catch(()=>{})}}catch(_){}st.name=$('sn').value.trim();st.sid=$('ss').value.trim();st.start=Date.now();$('start').classList.remove('on');render();tick();tm=setInterval(tick,1000)});
 render();
@@ -353,3 +410,4 @@ if(st.done)finish();else if(!st.start)$('start').classList.add('on');else{tick()
 </script>
 </body>
 </html>
+
