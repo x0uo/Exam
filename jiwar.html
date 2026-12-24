@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="الاختبار">
+<link rel="apple-touch-icon" href="icon.png">
+<title>اختبار دول الجوار</title>
+<meta name="claude:search" content="محاكاة لواجهة اختبار إلكتروني نهائي في مادة دول الجوار بأربعين سؤالًا: اختيار من متعدد، وصح وخطأ، وأسئلة مقالية. فيه عداد تنازلي لساعتين، وقائمة أرقام الأسئلة على الجانب، وتصحيح تلقائي مع إجابات نموذجية. واجهة داكنة شبيهة بمنصات الاختبارات الجامعية.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1f1f1f;--hd:#41403b;--top:#1c1c1b;--col:#1a1a19;--op:#2a2a28;--ln:#55544f;--ink:#f4f4f2;--mut:#a7a6a0;--g:#cdf23f;--gb:#63c52c;--b:#3479f2;--o:#f2a53e;--un:#56627a;--trk:#1c2230}
+body.light{color-scheme:light;--bg:#f4f4f6;--hd:#e4e4e8;--top:#dcdce0;--col:#e9e9ee;--op:#fff;--ln:#c6c6cc;--ink:#1b1b1d;--mut:#66666c;--un:#9aa3b5;--trk:#cdd6ea}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Tajawal,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.sb{background:#000;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:4px 16px 3px;font:600 12px/1.4 -apple-system,"SF Pro Text","Segoe UI",system-ui,sans-serif;direction:ltr}
+.sb .rt{display:flex;align-items:center;gap:5px}
+.sb svg{height:11px;fill:#fff}
+.tb{background:var(--top);display:flex;justify-content:space-between;align-items:center;padding:8px 14px}
+.tm{display:flex;align-items:center;gap:10px;color:var(--o);font-weight:700;font-size:14px;font-variant-numeric:tabular-nums;letter-spacing:.5px}
+.tm i{width:30px;height:30px;border-radius:7px;background:#3a3a38;display:grid;place-items:center}
+.tm svg{width:16px;height:16px;stroke:#c9c9cc}
+.sh{width:12px;height:13px;background:var(--gb);clip-path:polygon(50% 0,100% 18%,100% 55%,50% 100%,0 55%,0 18%)}
+.hd{background:linear-gradient(180deg,#4d4c45,#3e3d38);padding:10px 14px 14px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start;position:relative}
+.inf{flex:none;display:flex;flex-direction:column;gap:2px;font-size:13px}
+.inf .lb{color:#bdbcb6;font-size:12px}
+.inf .nm{font-weight:800;font-size:16px;margin-bottom:6px;color:#fff}
+.inf .r{font-weight:800;color:#fff}
+.sec{margin-top:8px;border:2px solid #4a7fd6;border-radius:7px;padding:5px 10px 7px;width:min(220px,100%);font-size:12px;font-weight:800;background:#34373d}
+.sec span{display:flex;justify-content:space-between;gap:10px}
+.sec u{display:block;height:3px;margin-top:5px;background:#555;border-radius:2px;overflow:hidden;text-decoration:none}
+.sec u b{display:block;height:100%;background:var(--g);transition:width .3s}
+.lf{flex:1;max-width:none;display:flex;flex-direction:column;gap:12px;padding-top:4px}
+.tl{display:flex;gap:6px;justify-content:flex-end}
+.tl button{border:1.5px solid #cfcfd3;border-radius:5px;font-size:12px;font-weight:700;padding:3px 14px}
+.pb{display:flex;align-items:center;gap:22px;font-size:11px;font-weight:700;color:#d8d8d4;padding-inline-start:18%}
+.pb .t{flex:1;height:4px;background:#1a2540;border-radius:2px;position:relative}
+.pb .t b{position:absolute;inset-block:0;right:0;background:var(--g);border-radius:2px;transition:width .3s}
+.pb em{font-style:normal;width:30px;text-align:left}
+.up{position:absolute;bottom:-11px;left:50%;transform:translateX(-50%);width:26px;height:14px;background:var(--hd);border-radius:0 0 5px 5px;display:grid;place-items:center;z-index:2}
+.up svg{width:9px;height:9px;fill:#e6e6e6}
+.cl .up svg{transform:rotate(180deg)}
+.cl .hd .inf .nm~*,.cl .lf .pb{display:none}
+</style>
+<div id="hdw">
+<div class="tb"><div class="tm"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span id="clock">02:00:00</span></div><span class="sh" aria-hidden="true"></span></div>
+<div class="hd">
+<div class="inf">
+<span class="lb">اسم الطالب</span>
+<span class="nm" id="nm"></span>
+<span class="r">الرقم الجامعي &nbsp;<bdi dir="ltr" id="sid"></bdi></span>
+<span class="r">الأسئلة &nbsp;<bdi dir="ltr" id="cnt">40/0</bdi></span>
+<span class="r">الوقت &nbsp;<bdi dir="ltr" id="mins">120/0</bdi> (دقيقة)</span>
+<div class="sec"><span><span>Default Section</span><span id="secp">0%</span></span><u><b id="secb" style="width:0"></b></u></div>
+</div>
+<div class="lf">
+<div class="tl"><button id="tools">الأدوات</button><button id="sum">الملخص</button></div>
+<div class="pb"><span class="t"><b id="p1" style="width:0"></b></span><em id="p1t">0%</em></div>
+<div class="pb"><span class="t"><b id="p2" style="width:0"></b></span><em id="p2t">0%</em></div>
+</div>
+<button class="up" id="up" aria-label="طي المعلومات"><svg viewBox="0 0 10 10"><path d="M5 2 9 8H1z"/></svg></button>
+</div>
+</div>
+
+<style>
+.bd{display:grid;grid-template-columns:58px minmax(0,1fr);min-height:calc(100vh - 210px)}
+.col{order:1;background:var(--col);padding:8px 0}
+.nums{display:flex;flex-direction:column;align-items:center;gap:8px;max-height:min(64vh,600px);overflow-y:auto;scrollbar-width:none;padding:2px 0}
+.nums::-webkit-scrollbar{display:none}
+.nums button{flex:none;width:32px;height:30px;border-radius:5px;background:var(--un);color:#fff;font-size:11px;font-weight:700;position:relative}
+.nums button.a{background:var(--gb)}
+.nums button.f::after{content:"";position:absolute;top:-3px;right:-3px;width:9px;height:9px;border-radius:50%;background:var(--o);border:2px solid var(--col)}
+.nums button.c{background:var(--b);width:42px;margin-left:-10px;clip-path:polygon(26% 0,100% 0,100% 100%,26% 100%,0 50%);padding-left:9px;border-radius:0 6px 6px 0}
+.mn{order:2;padding:0 18px 20px}
+.qb{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px 0 8px;border-bottom:1px solid var(--ln);color:var(--b)}
+.qb .no{font-size:16px;font-weight:700}
+.qb .ty{font-size:15px;font-weight:700;text-align:center}
+.qb .dg{font-size:12px;font-weight:700;text-align:left}
+.fr{display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+.fs{display:flex;align-items:center;gap:10px;color:var(--b);font-weight:700;font-size:15px}
+.fs button{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:17px;line-height:1;font-weight:700}
+#fp{background:#5a5a5e;color:#eee}#fm{background:#3a3a3d;color:#777}
+.sw{width:40px;height:24px;border-radius:12px;background:#4a4a4e;position:relative}
+.sw i{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#2c2c30;display:grid;place-items:center;transition:left .2s}
+.sw svg{width:11px;height:11px;fill:#7ea6ff}
+body.light .sw i{left:19px;background:#fff}
+</style>
+<div class="bd">
+<div class="col"><nav class="nums" id="nums" aria-label="أرقام الأسئلة"></nav></div>
+<div class="mn">
+<div class="qb"><span class="no" id="qno">س.1</span><span class="ty" id="qty">اختيارات متعددة</span><span class="dg" id="qdg">درجة السؤال: 1.00</span></div>
+<div class="fr"><div class="fs"><span>حجم الخط</span><button id="fp" aria-label="تكبير الخط">+</button><button id="fm" aria-label="تصغير الخط">−</button></div><button class="sw" id="sw" aria-label="الوضع الليلي"><i><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></i></button></div>
+<style>
+.qa{padding:14px 2px 4px;font-size:var(--fs,15px)}
+.qa .k,.qa .h{font-weight:800;margin-bottom:8px}
+.qa .t{font-weight:700;margin-bottom:8px;line-height:1.8}
+.qa .h{margin-bottom:14px}
+.op{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;border:1.5px solid var(--ln);border-radius:6px;padding:8px 14px;margin-bottom:12px;text-align:start;font-size:inherit;font-weight:700;background:var(--op)}
+.op i{flex:none;width:17px;height:17px;border-radius:50%;border:1.5px solid #8a8984}
+.op.s i{border:5px solid var(--b);background:#fff}
+textarea{width:100%;min-height:260px;background:var(--op);border:1px solid var(--ln);border-radius:4px;color:var(--ink);font:inherit;font-size:inherit;padding:14px;resize:vertical}
+.wc{color:var(--mut);font-size:12px;margin-top:4px}
+</style>
+<section class="qa" id="q" aria-live="polite"></section>
+<style>
+.nv{display:flex;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+.nv button{min-height:40px;border:1.5px solid #d6d6da;border-radius:4px;font-weight:700;font-size:14px}
+#prev{flex:0 1 330px;min-width:150px}
+.nv .md{flex:1;display:flex;justify-content:center;gap:10px}
+.nv .md button{padding:0 18px;min-width:96px}
+#next{flex:0 1 220px;min-width:110px;background:var(--b);border-color:var(--b);color:#fff;border-radius:7px;font-weight:500}
+#next.s{background:var(--gb);border-color:var(--gb)}
+#flag.on{border-color:var(--o);color:var(--o)}
+.nv button:disabled{opacity:.35;cursor:default}
+</style>
+<div class="nv"><button id="prev">السابق</button><div class="md"><button id="flag">علامة السؤال</button><button id="skip">تخطى</button></div><button id="next">التالي</button></div>
+</div>
+</div>
+
+<style>
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:16px;z-index:9}
+.modal.on{display:grid}
+.box{background:var(--hd);border:1px solid var(--ln);border-radius:8px;padding:20px;max-width:460px;width:100%;max-height:85vh;overflow:auto}
+.box h3{margin:0 0 8px;font-size:18px}.box p{color:var(--mut);margin:0 0 14px}
+.box .bt{display:flex;gap:10px}.box .bt button{flex:1;min-height:42px;border-radius:5px;border:1.5px solid #ccc;font-weight:700}
+.box .y{background:var(--gb);border-color:var(--gb)!important;color:#0e2506}
+.lg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.lg button{width:34px;height:30px;border-radius:5px;background:var(--un);color:#fff;font-size:11px;font-weight:700}
+.lg .a{background:var(--gb)}.lg .f{box-shadow:0 0 0 2px var(--o)}
+.res{display:none;max-width:900px;margin:auto;padding:20px 16px 60px}
+.res.on{display:block}
+.sc{display:flex;flex-wrap:wrap;gap:18px;align-items:center;background:var(--hd);border-radius:6px;padding:18px;margin-bottom:16px}
+.sc b{font-size:46px;line-height:1;color:var(--g)}
+.sc p{margin:0;color:var(--mut);flex:1 1 220px}
+.rv{border:1px solid var(--ln);border-radius:4px;padding:12px 14px;margin-bottom:10px;background:var(--op)}
+.rv h4{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;gap:8px;color:var(--b)}
+.ok{color:var(--gb)}.bad{color:#ef5a5a}
+.rv .l{color:var(--mut);font-size:12px;margin-top:8px}
+.rv .m{white-space:pre-wrap;background:var(--bg);border-radius:4px;padding:8px}
+.rv .md{background:color-mix(in srgb,var(--gb) 14%,var(--bg));border-radius:4px;padding:8px}
+.eg{display:flex;gap:8px;margin-top:6px}
+.eg button{width:44px;height:38px;border-radius:6px;border:1.5px solid var(--ln);font-weight:700}
+.eg button.on{background:var(--b);border-color:var(--b);color:#fff}
+.ag{min-height:42px;padding:0 22px;border-radius:5px;background:var(--b);color:#fff;font-weight:700}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box" id="box"></div></div>
+<div class="res" id="res"></div>
+
+<style>
+.pr{font-style:normal;font-size:11px;font-weight:500;color:#c4c4c4;border:1px solid #6a6a6a;border-radius:3px;padding:0 5px;margin-inline-start:6px}
+.ov{position:fixed;inset:0;background:#0b0b0b;display:none;z-index:8;overflow:auto}
+.ov.on{display:block}
+.st{max-width:460px;margin:12vh auto 0;padding:24px 18px;background:var(--hd);border-radius:10px}
+.st h2{margin:0 0 6px;font-size:20px}.st p{color:var(--mut);margin:0 0 16px;font-size:13px}
+.st label{display:block;font-size:13px;font-weight:700;margin:10px 0 4px}
+.st input{width:100%;min-height:44px;border-radius:6px;border:1px solid var(--ln);background:var(--op);color:var(--ink);font:inherit;font-size:16px;padding:0 12px}
+.cd{text-align:center}
+.cd .lk{width:56px;height:56px;border-radius:50%;background:#2c3a55;display:grid;place-items:center;margin:0 auto 12px}
+.cd .lk svg{width:24px;fill:none;stroke:#8fb4ff;stroke-width:2}
+.cd input{text-align:center;font-size:26px!important;letter-spacing:14px;min-height:56px!important;font-weight:700}
+.st .bk{background:transparent;border:1.5px solid var(--ln);color:var(--ink);margin-top:10px}
+.ce{color:#ef5a5a;font-size:13px;min-height:18px;margin-top:6px}
+.st button{width:100%;min-height:46px;margin-top:18px;border-radius:7px;background:var(--b);color:#fff;font-weight:700}
+.sw2{display:flex;flex-direction:column;min-height:100vh}
+.sw2 .in{flex:1;padding:90px 20px 20px;max-width:1180px;width:100%;margin:auto}
+.ck{width:40px;height:40px;border-radius:50%;background:#1d6b3e;display:grid;place-items:center;margin-inline-start:auto}
+.ck svg{width:18px;stroke:#4fd389;fill:none;stroke-width:3}
+.sw2 h2{font-size:clamp(22px,4vw,34px);color:#777;margin:14px 0 22px}
+.tj{color:inherit}
+.up2{background:#151515;border-radius:8px;padding:14px 16px}
+.up2 .a{color:#8a8a8a;font-size:15px}
+.up2 .b{display:flex;align-items:center;gap:16px;margin-top:10px;color:#7d7d7d;font-size:13px;direction:ltr}
+.up2 .b i{flex:1;height:3px;background:#1e3a26;border-radius:2px;overflow:hidden}
+.up2 .b i b{display:block;height:100%;width:0;background:#2e8b4d;transition:width 1.2s ease}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.kp div{background:#151515;border-radius:8px;padding:12px 14px}
+.kp span{display:block;color:#7d7d7d;font-size:12px}
+.kp b{display:block;color:#bdbdbd;font-size:20px;font-weight:700;margin-top:2px}
+.ft{background:#131313;padding:18px 20px}
+.ft button{width:100%;max-width:1140px;display:block;margin:auto;min-height:42px;border-radius:8px;background:#13213b;color:#8e9bb3;font-weight:500}
+.nt{position:fixed;inset:0;display:none;place-items:center;background:#0006;z-index:9;padding:16px}
+.nt.on{display:grid}
+.nb{position:relative;width:min(340px,100%);background:#2c2c2c;border:1px solid #5a5a5a;border-radius:4px;padding:36px 12px 12px;text-align:center}
+.nb .c{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:#22b573;border:3px solid #fff;display:grid;place-items:center}
+.nb .c svg{width:22px;stroke:#fff;fill:none;stroke-width:3.5}
+.nb h4{margin:0 0 10px;font-size:15px;font-weight:500}
+.nb p{margin:0 0 14px;font-size:14px}
+.nb button{width:100%;min-height:36px;border-radius:3px;background:#22b573;color:#fff;font-size:14px}
+</style>
+<div class="ov" id="start"><form class="st" id="sf"><h2>اختبار – دول الجوار</h2><p>٣٩ سؤال اختيار + سؤال مقالي = ٤٠ سؤالًا · ساعتان.</p><label for="sn">اسم الطالب</label><input id="sn" required autocomplete="off"><label for="ss">الرقم الجامعي</label><input id="ss" inputmode="numeric" autocomplete="off"><button>بدء الاختبار</button></form></div>
+<div class="ov" id="sub"><div class="sw2"><div class="in"><div class="ck"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div><h2>تم تحميل بيانات الاختبار بنجاح!</h2><div class="up2"><div class="a">تم رفع البيانات</div><div class="b"><span id="sp">…</span><i><b id="sbar"></b></i></div></div></div><div class="ft"><button id="show">قائمة الاختبارات</button></div></div></div>
+<div class="nt" id="nt"><div class="nb"><span class="c"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><h4>إشعار</h4><p>تم تحميل بيانات الاختبار بنجاح!</p><button id="ok">موافق</button></div></div>
+<style>
+@media(max-width:700px){
+.tb{padding:6px 10px}
+.hd{flex-wrap:wrap;padding:8px 10px 14px;gap:10px}
+.inf{flex:1 1 100%}
+.inf .nm{font-size:14px;max-width:calc(100% - 140px)}
+.lf{flex:1 1 100%;gap:9px;padding-top:0}
+.tl{position:absolute;top:10px;left:10px}
+.tl button{padding:3px 10px;font-size:11px}
+.pb{padding-inline-start:0;gap:10px}
+.sec{width:100%}
+.bd{grid-template-columns:46px minmax(0,1fr)}
+.nums button{width:30px;height:28px;font-size:10px}
+.nums button.c{width:38px;margin-left:-8px}
+.mn{padding:0 10px 18px}
+.qb{padding:14px 0 6px}
+.qb .no{font-size:14px}.qb .ty{font-size:13px}.qb .dg{font-size:10px}
+.fs{font-size:13px}
+.qa{padding-top:8px}
+.op{min-height:48px;padding:8px 10px;gap:10px}
+.nv{flex-wrap:nowrap;gap:6px;margin-top:16px}
+.nv button{font-size:12px;min-height:40px}
+#prev{flex:1 1 0;min-width:0}
+.nv .md{flex:0 0 auto;gap:6px}
+.nv .md button{padding:0 8px;min-width:0}
+#next{flex:1 1 0;min-width:0}
+}
+</style>
+<script>
+{
+const MCQ=[
+["وفق مقولة أبراهاميان، صُممت الثورة البيضاء من أجل:",["استباق ثورة حمراء من الأسفل","إقامة نظام جمهوري","كسب تأييد رجال الدين","مواجهة الغزو السوفييتي"],0],
+["الأعمدة الثلاثة التي قام عليها حكم محمد رضا شاه هي:",["الجيش والبيروقراطية والبازار","الجيش والبيروقراطية ومحسوبية البلاط","الجيش والمرجعية الدينية والأحزاب","السافاك والبرلمان والبيروقراطية"],1],
+["يُعد مركز الثورة البيضاء:",["فيالق محو الأمية","قانون حماية الأسرة","الإصلاح الزراعي","الخطط الخمسية"],2],
+["وُصفت إيران في عهد الشاه بأنها «دولة ريعية» بسبب:",["اعتمادها على الضرائب الزراعية","اعتمادها على المساعدات الأمريكية","اعتمادها على التجارة مع أوروبا","اعتمادها على عائدات النفط"],3],
+["المقصود بـ«نظرية التساقط» في عهد الشاه:",["توجيه الثروة النفطية إلى النخبة لتتساقط منها إلى الأسفل","توزيع الأراضي على الفلاحين مباشرة","تقليص الإنفاق العسكري لصالح الفقراء","نقل الصناعات من طهران إلى المقاطعات"],0],
+["أطلقت المعارضة على مؤسسة بهلوي وصف:",["عين الشاه وأذنه","الدولة الموازية","الأخطبوط","حزب نعم يا سيدي"],2],
+["الجمهور الأساسي الذي خاطبه علي شريعتي:",["العلماء وطلبة الحوزة","الشباب والإنتلجنتسيا","تجار البازار","ضباط الجيش"],1],
+["وسّع الخميني مفهوم ولاية الفقيه من الولاية على الأوقاف والقُصّر ليشمل:",["أموال الخمس فقط","القضاء الشرعي فقط","سلطة حكم الأمة كلها","المساجد والحوزات"],2],
+["المنظمة التي أسسها أتباع علي شريعتي وتبنت إسلامًا يساريًا مسلحًا:",["فدائيو الإسلام","فدائيو خلق","حزب توده","مجاهدو خلق"],3],
+["استُمدت فكرة تأسيس حزب رستاخيز (البعث الإيراني) من أطروحات:",["صامويل هنتنغتون","إرفاند أبراهاميان","فرانز فانون","ألكسيس دو توكفيل"],0],
+["كانت النتيجة الفعلية لتأسيس حزب رستاخيز:",["تعزيز استقرار النظام البهلوي","زعزعة النظام ودفع البازار ورجال الدين نحو الخميني","انضمام الإنتلجنتسيا إلى صف الشاه","تقوية المعارضة الموالية للشاه"],1],
+["يُراد بمثال «سفينة التايتنك» في تفسير الثورة الإيرانية أنه:",["الثورة وقعت بسبب أخطاء كارتر","الجيش كان قادرًا على إنقاذ النظام","مرض الشاه هو السبب الرئيس للسقوط","لا جدوى من تفسير الثورة بأخطاء اللحظة الأخيرة"],3],
+["مقالة «خمسون عامًا من الخيانة» التي جمعت جرائم البهلوية كتبها:",["مهدي بازرغان","علي شريعتي","أبو الحسن بني صدر","حسين علي منتظري"],2],
+["تمثلت الشرارة التي أطلقت أحداث الثورة في:",["افتتاحية جريدة اطلاعات التي هاجمت الخميني","حريق سينما عبادان","أحداث الجمعة الأسود","مغادرة الشاه البلاد"],0],
+["وُصفت مظاهرات عاشوراء التي صادقت على الجمهورية الإسلامية وعودة الخميني بأنها:",["الجمعة الأسود","استفتاء أمر واقع","الثورة الإسلامية الثانية","الثورة الثقافية"],1],
+["أراد مهدي بازرغان دستورًا على نمط:",["الملكية البريطانية الدستورية","النظام الرئاسي الأمريكي","الدستور التركي العلماني","الجمهورية الفرنسية الخامسة"],3],
+["عبّر بازرغان بعبارة «سكين بلا نصل» عن:",["ازدواج السلطة بين الحكومة المؤقتة ومؤسسات الظل الثورية","ضعف الجيش أمام الحرس الثوري","فشل الاستفتاء على الدستور","انهيار الاقتصاد بعد الثورة"],0],
+["الهيئة التي تملك حق الاعتراض على قوانين مجلس الشورى وتفحص المرشحين:",["مجلس الخبراء","مجمع تشخيص مصلحة النظام","مجلس صيانة الدستور","المجلس الثوري"],2],
+["الهيئة المختصة بتعيين القائد الأعلى في الجمهورية الإسلامية:",["مجلس صيانة الدستور","مجلس الخبراء","مجمع تشخيص مصلحة النظام","مجلس الشورى"],1],
+["أُطلق وصف «الثورة الإسلامية الثانية» على:",["الثورة الثقافية","الحرب العراقية الإيرانية","أحداث الجمعة الأسود","احتلال السفارة الأمريكية"],3],
+["تُعد مؤسسة المستضعفين وريثة:",["مؤسسة بهلوي","جهاز السافاك","حزب رستاخيز","وزارة الحرب"],0],
+["الفرق بين موقف الشاه وموقف الجمهورية الإسلامية من البازار:",["كلاهما حارب البازار","كلاهما تحالف مع البازار","الشاه حاربه والجمهورية تحالفت معه","الشاه تحالف معه والجمهورية حاربته"],2],
+["تأسس حزب العدالة والتنمية على يد:",["التقليديين في حزب السعادة","المجددين المنشقين عن حزب الفضيلة","قيادات حزب الشعب الجمهوري","أتباع جماعة غولن"],1],
+["وصف حزب العدالة والتنمية نفسه بأنه:",["حزب إسلامي","حزب قومي يميني","حزب يساري اجتماعي","حزب محافظ ديمقراطي"],3],
+["ترتبط معايير كوبنهاغن التي عدّل أردوغان المؤسسات وفقها بـ:",["الانضمام إلى الاتحاد الأوروبي","عضوية حلف الناتو","الانضمام إلى منظمة التجارة العالمية","الحصول على قروض صندوق النقد"],0],
+["تنظيم «أرغنيكون» هو:",["جمعية خيرية تابعة لغولن","حزب قومي معارض","منظمة قادها جنرالات متقاعدون لإعاقة الديمقراطية وقلب الحكومة","جهاز استخبارات رسمي"],2],
+["أهم ما تميزت به محاكمات أرغنيكون أنها:",["انتهت بإغلاق حزب العدالة والتنمية","المرة الأولى التي يُحاكم فيها جنرالات أمام القضاء المدني","أعادت للجيش دوره السياسي","أدت إلى تحالف أردوغان وأربكان"],1],
+["طبيعة الخلاف بين أردوغان وفتح الله غولن:",["خلاف أيديولوجي حول العلاقة بالغرب","خلاف حول إحياء الخلافة","خلاف اقتصادي حول الخصخصة","خلاف على النفوذ والمصالح داخل الدولة"],3],
+["هدف مشروع أربكان المعروف بـ D-8:",["تكتل للدول الإسلامية نواةً لأمم متحدة إسلامية","تحالف اقتصادي مع الاتحاد الأوروبي","شراكة عسكرية مع حلف الناتو","منظمة للدول الناطقة بالتركية"],0],
+["بدأ الخلاف بين أردوغان وغولن على الصعيد الخارجي بسبب:",["احتجاجات حديقة غازي","المفاوضات مع حزب العمال الكردستاني","حادثة سفينة مافي مرمرة","قضايا الفساد"],2],
+["اتهم أردوغان جماعة غولن بإنشاء:",["العثمانية الجديدة","الدولة الموازية","الإسلام الروحي","الناتو الإسلامي"],1],
+["أبرز ما جاء به استفتاء 2017 في تركيا:",["إعادة دور الجيش في مجلس الأمن القومي","إلغاء منصب رئيس الجمهورية","تقليص عدد أعضاء البرلمان","التحول إلى النظام الرئاسي وإلغاء منصب رئيس الوزراء"],3],
+["تميّز الحزب الشيوعي الإسرائيلي بأنه:",["أول حزب عربي خالص","حزب صهيوني يساري","الحزب غير الصهيوني الوحيد المسموح له بخوض الانتخابات","حزب يقاطع الكنيست"],2],
+["مؤسس الحركة الإسلامية في الداخل الفلسطيني:",["رائد صلاح","عبد الله نمر درويش","كمال خطيب","إبراهيم صرصور"],1],
+["موقف الجناح الشمالي للحركة الإسلامية من الكنيست:",["يشارك فيه بقائمة مستقلة","يشارك ضمن القائمة المشتركة","دخل الائتلاف الحكومي","يقاطعه ويتبنى سياسة الاختلاف"],3],
+["الشعار الذي رفعه التجمع الوطني الديمقراطي لإسرائيل:",["دولة لجميع مواطنيها","دولة يهودية ديمقراطية","دولة ثنائية القومية","دولة إسلامية على كامل فلسطين"],0],
+["المقصود بالقوائم الملحقة (قوائم الظل):",["قوائم الأحزاب الشيوعية","قوائم الحركة الإسلامية الجنوبية","قوائم يقودها زعماء حمائل وتصوت تلقائيًا للحزب الصهيوني الراعي","قوائم المستقلين اليهود"],2],
+["أول حزب صهيوني فتح صفوفه للعرب:",["مباي","مبام","حيروت","الليكود"],1],
+["تميزت القائمة العربية الموحدة بعد انسحابها من القائمة المشتركة بأنها:",["أول حزب عربي يقاطع الانتخابات","أول حزب عربي يعبر نسبة الحسم","أول حزب عربي يندمج مع حزب صهيوني","أول حزب عربي يشارك في ائتلاف حكومي"],3]];
+const TF=[];
+const ES=[
+["قارن بين علي شريعتي وآية الله الخميني من حيث: الجمهور الذي خاطبه كل منهما، والفكرة الأساسية لكل منهما، والموقف من رجال الدين.","الجمهور: شريعتي خاطب الشباب والإنتلجنتسيا (محاضرات حسينية الإرشاد والكتيبات والأشرطة)، أما الخميني فخاطب العلماء وطلبة الحوزة.<br><br>الفكرة: شريعتي رأى أن جوهر التشيع هو الثورة ضد كل أشكال الاضطهاد (الإقطاع والرأسمالية والإمبريالية)، وحوّل الإسلام من دين إلى أيديولوجية سياسية، وأعاد تفسير المصطلحات تفسيرًا ثوريًا («كل أرض كربلاء وكل يوم عاشوراء»، الحسين ثائر، المستضعفون هم الجماهير). أما الخميني فقدّم ولاية الفقيه: للمجتهد سلطة حكم الأمة، والملكية جاهلية يجب إسقاطها، ووسّع الولاية من الأوقاف والقُصّر إلى الأمة كلها.<br><br>الموقف من رجال الدين: شريعتي هاجمهم ووصفهم بأفيون الجماهير، وانتقد تحالفهم مع البازار، وفرّق بين التشيع الأحمر والتشيع الأسود، ونقل مهمة التغيير إلى الإنتلجنتسيا. أما الخميني فهو منهم ويخاطبهم، وتجنّب في خطابه العام ذكر ولاية الفقيه."]];
+
+const Q=[...MCQ.map(x=>({t:'m',q:x[0],o:x[1],a:x[2]})),...TF.map(x=>({t:'t',q:x[0],o:['صح','خطأ'],a:x[1]})),...ES.map(x=>({t:'e',q:x[0],m:x[1]}))];
+const TY={m:['اختيارات متعددة','اختر الإجابة الصحيحة:'],t:['صح / خطأ','أجب بـ "صحيح" أو "خطأ":'],e:['مقالي','أجب عن السؤال التالي:']};
+const N=Q.length,DUR=120*60*1000,KEY='jiwar-exam-v1';
+let st={ans:{},flag:{},cur:0,start:0,done:false,fs:15,light:false,name:'',sid:'',seen:false};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.ans)st=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ok=i=>Q[i].t==='e'?!!(st.ans[i]&&st.ans[i].trim()):st.ans[i]!==undefined;
+const done=()=>Q.filter((_,i)=>ok(i)).length;
+
+function side(){
+ $('nums').innerHTML=Q.map((_,i)=>`<button data-i="${i}" class="${i===st.cur?'c':ok(i)?'a':''}${st.flag[i]?' f':''}" aria-label="سؤال ${i+1}">${i+1}</button>`).join('');
+ const c=$('nums').querySelector('.c');if(c)c.scrollIntoView({block:'nearest'});
+}
+function head(){
+ const n=done(),p=Math.round(n/N*100);
+ $('cnt').textContent=N+'/'+n;$('secp').textContent=p+'%';$('secb').style.width=p+'%';$('p1').style.width=p+'%';$('p1t').textContent=p+'%';
+}
+function q(){
+ const i=st.cur,x=Q[i];
+ $('qno').textContent='س.'+(i+1);$('qty').textContent=TY[x.t][0];$('qdg').textContent='درجة السؤال: '+(x.t==='e'?'3.00':'1.00');
+ let b;
+ if(x.t==='e'){const v=st.ans[i]||'';b=`<textarea id="ta" placeholder="اكتب إجابتك هنا">${esc(v)}</textarea><div class="wc" id="wc">${v.trim()?v.trim().split(/\s+/).length:0} كلمة</div>`}
+ else b=x.o.map((o,k)=>`<button class="op${st.ans[i]===k?' s':''}" data-k="${k}" role="radio" aria-checked="${st.ans[i]===k}"><i></i><span>${o}</span></button>`).join('');
+ $('q').innerHTML=`<div class="k">${TY[x.t][1]}</div><div class="t">${x.q}</div>${x.t==='e'?'':'<div class="h">يرجى تحديد خيار واحد مناسب</div>'}${b}`;
+ $('flag').classList.toggle('on',!!st.flag[i]);$('prev').disabled=i===0;
+ const last=i===N-1;$('next').textContent=last?'تسليم':'التالي';$('next').classList.toggle('s',last);
+}
+function render(){$('nm').textContent=st.name;$('sid').textContent=st.sid;document.body.classList.toggle('light',!!st.light);document.documentElement.style.setProperty('--fs',st.fs+'px');side();head();q();save()}
+function go(i){st.cur=Math.max(0,Math.min(N-1,i));render()}
+
+$('nums').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+$('q').addEventListener('click',e=>{const o=e.target.closest('.op');if(o){st.ans[st.cur]=+o.dataset.k;render()}});
+$('q').addEventListener('input',e=>{if(e.target.id==='ta'){st.ans[st.cur]=e.target.value;const v=e.target.value.trim();$('wc').textContent=(v?v.split(/\s+/).length:0)+' كلمة';side();head();save()}});
+$('fp').onclick=()=>{st.fs=Math.min(24,st.fs+1);render()};
+$('fm').onclick=()=>{st.fs=Math.max(13,st.fs-1);render()};
+$('sw').onclick=()=>{st.light=!st.light;render()};
+$('up').onclick=()=>$('hdw').classList.toggle('cl');
+$('prev').onclick=()=>go(st.cur-1);
+$('next').onclick=()=>st.cur===N-1?ask():go(st.cur+1);
+$('skip').onclick=()=>{for(let k=1;k<=N;k++){const j=(st.cur+k)%N;if(!ok(j))return go(j)}go(st.cur+1)};
+$('flag').onclick=()=>{st.flag[st.cur]=!st.flag[st.cur];render()};
+const modal=h=>{$('box').innerHTML=h;$('modal').classList.add('on')};
+const close=()=>$('modal').classList.remove('on');
+$('modal').addEventListener('click',e=>{
+ if(e.target.id==='modal'||e.target.dataset.x!==undefined)close();
+ if(e.target.dataset.go!==undefined){close();go(+e.target.dataset.go)}
+ if(e.target.id==='yes'){close();finish()}
+ if(e.target.id==='tp')$('fp').click();if(e.target.id==='tm2')$('fm').click();if(e.target.id==='tsw')$('sw').click();
+});
+$('sum').onclick=()=>{const f=Object.keys(st.flag).filter(k=>st.flag[k]).length;modal(`<h3>الملخص</h3><p>تمت الإجابة: ${done()} من ${N} · بدون إجابة: ${N-done()} · عليها علامة: ${f}</p><div class="lg">${Q.map((_,i)=>`<button data-go="${i}" class="${ok(i)?'a':''}${st.flag[i]?' f':''}">${i+1}</button>`).join('')}</div><div class="bt"><button data-x>إغلاق</button><button id="yes" class="y">تسليم الاختبار</button></div>`)};
+$('tools').onclick=()=>modal(`<h3>الأدوات</h3><p>تحكم بحجم الخط والوضع الليلي.</p><div class="bt" style="margin-bottom:10px"><button id="tp">تكبير الخط +</button><button id="tm2">تصغير الخط −</button></div><div class="bt" style="margin-bottom:10px"><button id="tsw">تبديل الوضع الليلي</button></div><div class="bt"><button data-x>إغلاق</button></div>`);
+function ask(){const l=N-done();modal(`<h3>تسليم الاختبار</h3><p>${l?`يوجد ${l} سؤال بدون إجابة. هل تريد تسليم الاختبار؟`:'تمت الإجابة على جميع الأسئلة. هل تريد تسليم الاختبار؟'}</p><div class="bt"><button data-x>رجوع</button><button id="yes" class="y">تسليم</button></div>`)}
+
+function finish(){
+ st.done=true;save();clearInterval(tm);
+ $('hdw').style.display='none';document.querySelector('.bd').style.display='none';
+ if(!st.seen){$('sub').classList.add('on');$('sbar').style.width='0';setTimeout(()=>$('sbar').style.width='100%',50);setTimeout(()=>{$('sp').textContent='100%';$('nt').classList.add('on')},1300)}
+ let sc=0,h='';
+ Q.forEach((x,i)=>{
+  if(x.t!=='e'){const c=st.ans[i]===x.a;if(c)sc++;
+   h+=`<div class="rv"><h4><span>س.${i+1} · ${TY[x.t][0]}</span><span class="${c?'ok':'bad'}">${c?'✓ صحيحة':st.ans[i]===undefined?'✗ بدون إجابة':'✗ خاطئة'}</span></h4><div>${x.q}</div><div class="l">إجابتك: ${st.ans[i]===undefined?'—':x.o[st.ans[i]]} · الصحيحة: <b class="ok">${x.o[x.a]}</b></div></div>`}
+  else h+=`<div class="rv"><h4><span>س.${i+1} · مقالي</span></h4><div>${x.q}</div><div class="l">إجابتك</div><div class="m">${esc(st.ans[i]||'—')}</div><div class="l">الإجابة النموذجية</div><div class="md">${x.m}</div><div class="l">قيّم إجابتك بعد المقارنة بالنموذجية (من 3):</div><div class="eg" data-i="${i}">${[0,1,2,3].map(v=>`<button data-v="${v}" class="${(st.eg||{})[i]===v?'on':''}">${v}</button>`).join('')}</div></div>`});
+ const u=Math.min(120,Math.round((Date.now()-st.start)/60000));
+ $('res').innerHTML=`<div class="sc"><b id="tot"></b><p><span id="brk"></span><br>الوقت المستخدم: ${u} دقيقة · قيّم كل سؤال مقالي من 3 تحت عشان تكتمل الدرجة</p><button class="ag" id="ag">إعادة الاختبار</button></div>${h}`;
+ const upd=()=>{const eg=st.eg||{};const es=Object.values(eg).reduce((a,b)=>a+b,0),n=Object.keys(eg).length;const NO=Q.filter(x=>x.t!=='e').length,NE=Q.length-NO;$('tot').textContent=(sc+es)+'/'+(NO+NE*3);$('brk').textContent=`الموضوعي: ${sc}/${NO} · المقالي: ${es}/${NE*3} (قيّمت ${n} من ${NE})`};upd();
+ $('res').onclick=e=>{const b=e.target.closest('.eg button');if(!b)return;const i=b.parentElement.dataset.i;st.eg=st.eg||{};st.eg[i]=+b.dataset.v;save();b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));upd()};
+ if(st.seen)$('res').classList.add('on');window.scrollTo(0,0);
+ $('ag').onclick=()=>{st={ans:{},flag:{},cur:0,start:0,done:false,fs:st.fs,light:st.light,name:st.name,sid:st.sid,seen:false,eg:{}};save();location.reload()};
+}
+const pad=n=>String(n).padStart(2,'0');
+function tick(){
+ const el=Math.min(DUR,Date.now()-st.start),left=DUR-el,s=Math.floor(left/1000),p=Math.round(el/DUR*100);
+ $('clock').textContent=`${pad(Math.floor(s/3600))}:${pad(Math.floor(s%3600/60))}:${pad(s%60)}`;
+ $('mins').textContent='120/'+Math.floor(el/60000);$('p2').style.width=p+'%';$('p2t').textContent=p+'%';
+ if(left<=0&&!st.done)finish();
+}
+let tm;
+$('ok').onclick=()=>$('nt').classList.remove('on');
+$('show').onclick=()=>{st.seen=true;save();$('sub').classList.remove('on');$('res').classList.add('on');window.scrollTo(0,0)};
+$('sn').value=st.name;$('ss').value=st.sid;
+$('sf').addEventListener('submit',e=>{e.preventDefault();try{const d=document.documentElement,r=d.requestFullscreen||d.webkitRequestFullscreen;if(r){const p=r.call(d);if(p&&p.catch)p.catch(()=>{})}}catch(_){}st.name=$('sn').value.trim();st.sid=$('ss').value.trim();st.start=Date.now();$('start').classList.remove('on');render();tick();tm=setInterval(tick,1000)});
+render();
+if(st.done)finish();else if(!st.start)$('start').classList.add('on');else{tick();tm=setInterval(tick,1000)}
+}
+</script>
+</body>
+</html>
